@@ -1,0 +1,45 @@
+<section class="proyectos" id="proyectos">
+  <div class="proyectos-container">
+    <p class="seccion-label">Proyectos</p>
+    <h2 class="seccion-titulo">Lo que he construido</h2>
+
+    <div class="proyectos-grid">
+      @for (proyecto of proyectos; track proyecto.nombre) {
+        <div class="proyecto-card">
+
+          <div class="proyecto-imagen" [style.background]="proyecto.imagenes.length === 0 ? proyecto.color : 'transparent'">
+            @if (proyecto.imagenes.length > 0) {
+              <img [src]="proyecto.imagenes[proyecto.imagenActiva]" [alt]="proyecto.nombre" />
+              @if (proyecto.imagenes.length > 1) {
+                <button class="img-nav prev" (click)="cambiarImagen(proyecto, -1)">&#8249;</button>
+                <button class="img-nav next" (click)="cambiarImagen(proyecto, 1)">&#8250;</button>
+                <div class="img-dots">
+                  @for (img of proyecto.imagenes; track $index) {
+                    <span class="dot" [class.activo]="$index === proyecto.imagenActiva"></span>
+                  }
+                </div>
+              }
+            } @else {
+              <div class="proyecto-icono">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+            }
+          </div>
+
+          <div class="proyecto-info">
+            <h3 class="proyecto-nombre">{{ proyecto.nombre }}</h3>
+            <p class="proyecto-descripcion">{{ proyecto.descripcion }}</p>
+            <div class="proyecto-tags">
+              @for (tech of proyecto.tecnologias; track tech) {
+                <span class="tag">{{ tech }}</span>
+              }
+            </div>
+          </div>
+
+        </div>
+      }
+    </div>
+  </div>
+</section>

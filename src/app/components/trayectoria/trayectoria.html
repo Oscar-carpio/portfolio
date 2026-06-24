@@ -1,0 +1,61 @@
+<section class="trayectoria" id="trayectoria">
+  <div class="trayectoria-container">
+    <p class="seccion-label">Trayectoria</p>
+    <h2 class="seccion-titulo">Formación y experiencia</h2>
+
+    <div class="trayectoria-grid">
+      <div class="trayectoria-col">
+        <h3 class="col-titulo">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+          Formación
+        </h3>
+        <div class="timeline">
+          @for (item of formacion; track item.titulo) {
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h4 class="timeline-titulo">{{ item.titulo }}</h4>
+                  <span class="timeline-periodo">{{ item.periodo }}</span>
+                </div>
+                <p class="timeline-empresa">{{ item.centro }} · {{ item.lugar }}</p>
+                <p class="timeline-descripcion">{{ item.descripcion }}</p>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+
+      <div class="trayectoria-col">
+        <h3 class="col-titulo">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+          </svg>
+          Experiencia
+        </h3>
+        <div class="timeline">
+          @for (item of experiencia; track item.puesto) {
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <h4 class="timeline-titulo">{{ item.puesto }}</h4>
+                  <span class="timeline-periodo">{{ item.periodo }}</span>
+                </div>
+                <p class="timeline-empresa">{{ item.empresa }}</p>
+                <p class="timeline-descripcion">{{ item.descripcion }}</p>
+                <div class="timeline-tags">
+                  @for (tech of item.tecnologias; track tech) {
+                    <span class="tag">{{ tech }}</span>
+                  }
+                </div>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

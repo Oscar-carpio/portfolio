@@ -1,0 +1,147 @@
+.sobre-mi {
+  padding: 6rem 2rem;
+  background: var(--color-bg-secondary);
+}
+
+.sobre-mi-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 75%;
+}
+
+.seccion-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #e11d48;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.5rem;
+}
+
+.seccion-titulo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 3rem;
+  letter-spacing: -0.02em;
+}
+
+.sobre-mi-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.foto-wrapper {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+}
+
+.foto-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sobre-mi-texto {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+.sobre-mi-texto strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.habilidades-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.habilidad-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.habilidad-icono {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.habilidad-titulo {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 0.25rem;
+}
+
+.habilidad-descripcion {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+[data-theme="dark"] .sobre-mi {
+  background: #0f172a;
+}
+
+[data-theme="dark"] .seccion-titulo {
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .sobre-mi-texto {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .sobre-mi-texto strong {
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .habilidad-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+[data-theme="dark"] .habilidad-titulo {
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .habilidad-descripcion {
+  color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+  .sobre-mi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foto-wrapper {
+    max-width: 250px;
+    margin: 0 auto;
+  }
+
+  .habilidades-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sobre-mi-container {
+    width: 100%;
+  }
+
+  .seccion-titulo {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,48 @@
+<nav [class.scrolled]="scrolled()">
+  <div class="nav-container">
+
+    <div class="nav-logo">
+      <img src="YO.PNG" alt="Oscar Soria" class="avatar" />
+      <span class="logo-nombre">Oscar Soria</span>
+    </div>
+
+    <ul class="nav-links" [class.open]="menuAbierto()">
+      <li>
+        <a href="#inicio" (click)="navegarA('inicio')" [class.activo]="seccionActiva() === 'inicio'">
+          inicio
+        </a>
+      </li>
+      <li>
+        <a href="#sobre-mi" (click)="navegarA('sobre-mi')" [class.activo]="seccionActiva() === 'sobre-mi'">
+           sobre mí
+        </a>
+      </li>
+    
+      <li>
+        <a href="#proyectos" (click)="navegarA('proyectos')" [class.activo]="seccionActiva() === 'proyectos'">
+           proyectos
+        </a>
+      </li>
+      <li>
+        <a href="#trayectoria" (click)="navegarA('trayectoria')" [class.activo]="seccionActiva() === 'trayectoria'">
+           trayectoria
+        </a>
+      </li>
+      
+    </ul>
+
+    <div class="nav-right">
+      <div class="theme-toggle" (click)="toggleTheme()" [class.dark]="darkMode()" role="button" aria-label="Cambiar tema">
+        <div class="toggle-track">
+          <div class="toggle-thumb"></div>
+        </div>
+      </div>
+      <button class="menu-toggle" (click)="toggleMenu()" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>

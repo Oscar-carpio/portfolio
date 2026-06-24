@@ -1,0 +1,42 @@
+<section class="sobre-mi" id="sobre-mi">
+  <div class="sobre-mi-container">
+    <p class="seccion-label">Sobre mí</p>
+    <h2 class="seccion-titulo">¿Quién soy?</h2>
+
+    <div class="sobre-mi-grid">
+      <div class="sobre-mi-foto">
+        <div class="foto-wrapper">
+          <img src="persona.jpg" alt="Oscar Soria" />
+        </div>
+      </div>
+
+      <div class="sobre-mi-contenido">
+        <p class="sobre-mi-texto">
+          Soy <strong>Oscar Eduardo Soria López</strong>, desarrollador recién graduado en DAM con formación previa en ASIR.
+          Apasionado por construir soluciones reales, desde APIs REST con Python y Java hasta aplicaciones Android con Kotlin.
+        </p>
+        <p class="sobre-mi-texto">
+          Antes de dedicarme al desarrollo, trabajé durante varios años en administración y gestión empresarial,
+          manejando ERPs como <strong>Sage 200 y Odoo</strong>, y plataformas CAE/PRL. En <strong>Nalanda Global</strong>
+          también participé activamente con el equipo de desarrollo en el testing de actualizaciones de la plataforma,
+          lo que me dio una visión práctica de cómo la tecnología resuelve problemas reales de negocio.
+        </p>
+        <p class="sobre-mi-texto">
+          Fuera del código me apasiona la música — toco la guitarra eléctrica y piano. Soy alguien muy sociable en mi comunidad.
+        </p>
+
+        <div class="habilidades-grid">
+          @for (hab of habilidades; track hab.titulo) {
+            <div class="habilidad-card">
+              <span class="habilidad-icono">{{ hab.icono }}</span>
+              <div>
+                <h4 class="habilidad-titulo">{{ hab.titulo }}</h4>
+                <p class="habilidad-descripcion">{{ hab.descripcion }}</p>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
