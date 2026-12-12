@@ -1,1 +1,21 @@
-<p>contacto works!</p>
+<section class="contacto" id="contacto">
+  <div class="contacto-container">
+    <p class="seccion-label">Contacto</p>
+    <h2 class="seccion-titulo">¿Hablamos?</h2>
+    <p class="contacto-texto">
+      Busco mi primer puesto como desarrollador junior Android o backend, en Madrid o en remoto.
+      Si crees que encajo en tu equipo, escríbeme.
+    </p>
+
+    <div class="contacto-acciones">
+      <a class="btn-primary" [href]="'mailto:' + email">{{ email }}</a>
+      <a class="btn-secondary" href="cv/CV_Oscar_Soria.pdf" download>Descargar CV (PDF)</a>
+    </div>
+
+    <div class="contacto-redes">
+      <a href="https://www.linkedin.com/in/oscarsorialopez" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/Oscar-carpio" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+  <footer class="pie">© {{ anio }} Oscar Soria · Hecho con Angular y servido desde mi VPS con Caddy</footer>
+</section>

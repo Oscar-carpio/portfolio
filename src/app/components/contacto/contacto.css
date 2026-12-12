@@ -1,0 +1,58 @@
+.contacto {
+  padding: 6rem 2rem 2rem;
+  background: var(--color-bg-secondary);
+  text-align: center;
+}
+
+.contacto-container {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.contacto .seccion-titulo {
+  margin-bottom: 1rem;
+}
+
+.contacto-texto {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.contacto-acciones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.contacto-redes {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.contacto-redes a {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contacto-redes a:hover {
+  text-decoration: underline;
+}
+
+.pie {
+  margin-top: 5rem;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+:host-context([data-theme="dark"]) .contacto {
+  background: #1e293b;
+}
+
+:host-context([data-theme="dark"]) .contacto-redes a {
+  color: #a5b4fc;
+}

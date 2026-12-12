@@ -1,0 +1,19 @@
+<section class="stack" id="stack">
+  <div class="stack-container">
+    <p class="seccion-label">Stack</p>
+    <h2 class="seccion-titulo">Con qué trabajo</h2>
+
+    <div class="stack-grid">
+      @for (grupo of grupos; track grupo.titulo) {
+        <div class="stack-card">
+          <h3 class="stack-titulo">{{ grupo.titulo }}</h3>
+          <div class="stack-items">
+            @for (item of grupo.items; track item) {
+              <span class="tag">{{ item }}</span>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
