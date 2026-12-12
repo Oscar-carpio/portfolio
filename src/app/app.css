@@ -25,6 +25,10 @@ html {
 body {
   font-family: var(--font-main);
   background-color: var(--color-bg);
+  background-image: url('/fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
   color: var(--color-text);
   line-height: 1.6;
 }
@@ -40,6 +44,9 @@ main {
   --color-text: #f1f5f9;
   --color-text-muted: #94a3b8;
   --color-border: #334155;
+}
+[data-theme="dark"] body {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('/fondo.jpg');
 }
 
 
