@@ -15,31 +15,45 @@ export class Trayectoria {
       centro: 'Instituto FOC',
       lugar: 'Madrid',
       periodo: '2024 — 2026',
-      descripcion: 'Desarrollo de Aplicaciones Multiplataforma. Especialización en backend con Python/FastAPI, Android con Kotlin y Java.'
+      descripcion: 'Desarrollo de Aplicaciones Multiplataforma: Java, Kotlin y Android, bases de datos, Python y desarrollo de juegos con Unity.'
     },
     {
       titulo: 'Técnico Superior en ASIR',
-      centro: 'Instituto San Juan de la Cruz',
-      lugar: 'Murcia',
-      periodo: 'Años anteriores',
-      descripcion: 'Administración de Sistemas Informáticos en Red. Linux, Windows Server, Active Directory y virtualización.'
+      centro: 'IES San Juan de la Cruz',
+      lugar: '',
+      periodo: '2016 — 2018',
+      descripcion: 'Administración de Sistemas Informáticos en Red: Linux, Windows Server, Active Directory, redes TCP/IP, virtualización y seguridad.'
+    },
+    {
+      titulo: 'Técnico Superior en Administración y Finanzas',
+      centro: 'IES Ribera de los Molinos',
+      lugar: '',
+      periodo: '2013 — 2015',
+      descripcion: 'Gestión administrativa, contable y de recursos humanos.'
     }
   ];
 
   experiencia = [
     {
-      puesto: 'Desarrollador Python — Prácticas',
-      empresa: 'Pegasus Medical Iberia',
+      puesto: 'Prácticas de desarrollo de software (FCT)',
+      empresa: 'Pegasus Medical Iberia · Madrid',
       periodo: 'Feb 2026 — May 2026',
-      descripcion: 'Desarrollo de API RFID Bridge, microservicio FastAPI para gestión multi-reader de lectores Impinj R700. Refactorización de arquitectura single-reader a multi-reader.',
-      tecnologias: ['Python', 'FastAPI', 'RFID', 'Docker', 'Laravel']
+      descripcion: 'Microservicio en Python que integra lectores RFID Impinj R700 con un backend Laravel por webhooks. Cliente REST del lector, paso de un lector a varios y simulador para probar sin hardware. Trabajo con tablero Kanban.',
+      tecnologias: ['Python', 'Flask', 'REST', 'Laravel', 'Tkinter']
     },
     {
-      puesto: 'Administrativo y Gestor de Plataformas',
-      empresa: 'NalandaGlobal y otras empresas',
-      periodo: 'Entre ASIR y DAM',
-      descripcion: 'Gestión administrativa con ERPs Sage 200 y Odoo. Manejo de plataformas CAE/PRL, coordinación de documentación y gestión de proveedores.',
-      tecnologias: ['Sage 200', 'Odoo', 'CAE/PRL', 'ERP']
+      puesto: 'Administración y gestión documental CAE',
+      empresa: 'Foreto Construcciones',
+      periodo: 'May 2023 — Feb 2026',
+      descripcion: 'Gestión de plataformas CAE (Metacontratas, E-Coordina, Nalanda) y del ERP Ekon; documentación y personal de subcontratas.',
+      tecnologias: ['CAE/PRL', 'ERP Ekon']
+    },
+    {
+      puesto: 'Gestión documental CAE',
+      empresa: 'Nalanda Global',
+      periodo: 'Feb 2019 — Dic 2022',
+      descripcion: 'Administración de la plataforma CAE y del ERP Odoo. Colaboré con el equipo de desarrollo probando las actualizaciones de la plataforma.',
+      tecnologias: ['CAE/PRL', 'Odoo', 'Testing']
     }
   ];
 }

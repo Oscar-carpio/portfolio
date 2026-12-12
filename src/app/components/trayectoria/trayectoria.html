@@ -18,9 +18,11 @@
               <div class="timeline-content">
                 <div class="timeline-header">
                   <h4 class="timeline-titulo">{{ item.titulo }}</h4>
-                  <span class="timeline-periodo">{{ item.periodo }}</span>
+                  @if (item.periodo) {
+                    <span class="timeline-periodo">{{ item.periodo }}</span>
+                  }
                 </div>
-                <p class="timeline-empresa">{{ item.centro }} · {{ item.lugar }}</p>
+                <p class="timeline-empresa">{{ item.centro }}@if (item.lugar) { · {{ item.lugar }} }</p>
                 <p class="timeline-descripcion">{{ item.descripcion }}</p>
               </div>
             </div>

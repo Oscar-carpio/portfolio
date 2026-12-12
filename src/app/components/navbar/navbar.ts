@@ -14,7 +14,7 @@ export class Navbar {
   darkMode = signal(false);
   seccionActiva = signal('inicio');
 
-  secciones = ['inicio', 'sobre-mi', 'proyectos', 'trayectoria'];
+  secciones = ['inicio', 'sobre-mi', 'stack', 'proyectos', 'trayectoria', 'contacto'];
 
   private scrollBloqueado = false;
 

@@ -6,4 +6,7 @@ import { Component } from '@angular/core';
   templateUrl: './contacto.html',
   styleUrl: './contacto.css',
 })
-export class Contacto {}
+export class Contacto {
+  readonly email = 'oscar680557@gmail.com';
+  readonly anio = new Date().getFullYear();
+}

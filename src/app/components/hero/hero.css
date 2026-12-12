@@ -213,3 +213,24 @@
   border-color: #334155;
   color: #f1f5f9;
 }
+/* Dos columnas en escritorio: texto a la izquierda, código a la derecha */
+@media (min-width: 900px) {
+  .hero-container {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+  }
+}
+
+.card-code {
+  margin: 0;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+@media (max-width: 899px) {
+  .hero-right {
+    display: none;
+  }
+}
