@@ -21,14 +21,14 @@ export class Trayectoria {
       titulo: 'Técnico Superior en ASIR',
       centro: 'IES San Juan de la Cruz',
       lugar: '',
-      periodo: '',
+      periodo: '2016 — 2018',
       descripcion: 'Administración de Sistemas Informáticos en Red: Linux, Windows Server, Active Directory, redes TCP/IP, virtualización y seguridad.'
     },
     {
       titulo: 'Técnico Superior en Administración y Finanzas',
       centro: 'IES Ribera de los Molinos',
       lugar: '',
-      periodo: '',
+      periodo: '2013 — 2015',
       descripcion: 'Gestión administrativa, contable y de recursos humanos.'
     }
   ];
