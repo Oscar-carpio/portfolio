@@ -32,13 +32,14 @@ export class Proyectos {
       nombre: 'Ensayo',
       subtitulo: 'App Android + API propia desplegada',
       descripcion:
-        'App para músicos y bandas: repertorio con acordes, transposición, setlists, modo directo con metrónomo, afinador y setlists compartidas con el grupo. Funciona sin conexión y se sincroniza con mi backend.',
+        'App para músicos y bandas: repertorio con acordes, transposición, setlists, afinador y setlists compartidas con el grupo. En el modo directo, cuando quien dirige cambia de canción, los móviles de toda la banda cambian a la vez. Funciona sin conexión y se sincroniza con mi backend.',
       puntos: [
         'Android offline-first con Room (migraciones testeadas), Hilt, Coroutines/Flow y WorkManager para sincronizar en segundo plano.',
+        'Directo sincronizado en tiempo real con WebSocket (Spring + OkHttp), autenticado con JWT y con reconexión automática.',
         'API REST en Spring Boot + PostgreSQL con login JWT, migraciones Flyway y tests de integración con Testcontainers.',
         'Desplegada con Docker Compose y Caddy (HTTPS) en mi VPS: api.oscarsoria.dev. CI con GitHub Actions en los dos repos.'
       ],
-      tecnologias: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt', 'Retrofit', 'WorkManager', 'Spring Boot', 'PostgreSQL', 'Docker'],
+      tecnologias: ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt', 'Retrofit', 'WorkManager', 'Spring Boot', 'WebSocket', 'PostgreSQL', 'Docker'],
       imagenes: ['proyectos/ensayo.png'],
       imagenActiva: 0,
       enlaces: [
